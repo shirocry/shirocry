@@ -1,12 +1,8 @@
 <p align="center"><img src="resources/cyn.gif" width="400" /></p>
 
 <p align="center">
-  <a href="https://twitter.com/0xshirocry" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/0xshirocry" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <a href="https://twitter.com/0xshirocry" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://instagram.com/0xshirocry" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 
@@ -41,12 +37,12 @@
 
 <h2 align="center"> 📊 <em>Statistics</em></h2>
 
-<div align = "center"> 
+<div align="center">
 
- ![](https://nirzak-streak-stats.vercel.app/?user=shirocry&theme=dark&background=000000&hide_border=false&sideNums=ffffff&currStreakNum=ffffff&fire=ffffff&ring=ffffff&stroke=fffffff&currStreakLabel=ffffff&card_width=401)<br/><br/>
+<img src="https://streak-stats.demolab.com/?user=shirocry&theme=dark&background=000000&hide_border=false&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&card_width=401" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shirocry&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=false" width="100%"/>
+<br/><br/>
+
+<img src="https://fabianocouto-activity-graph.vercel.app/graph?username=shirocry&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=false" width="100%" />
 
 </div>
-
-
